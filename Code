@@ -1,0 +1,89 @@
+#MY ADVENTURE STORY
+def caught():
+        ('''Person:Hi! Lovely weather isn't it?
+        Me:Umm
+        Person:Right.Where are my manners!!
+        Good evening.I'm the Doctor.Am i in India?
+        Me:Yup
+        Doctor: Really?What year is it?''')
+        print('''Internal dialogue:
+        Me:What a strange guy!! Should i continue this conversation or tell him off?''')
+        c=input("yes for continue, no for leaving: ")
+        if c=='yes':
+          print('Reminder:He wants to know the year.')
+          d=int(input('enter the year: '))
+          print("Doctor:", d,'''Really?Right year wrong century.
+          Me:What?
+          Doctor:What's your name?''')
+          e=input("Enter your name: ")
+          print("Doctor:You see", e ,'''I am actually a time traveller. 
+          I'm a time lord from Gallifry.Last of my kind. This box is my time machine.
+          She's called the TARDIS.
+          Me:Really...?
+          Doctor:Yup.And i'm late for a wedding.Gotta go!!
+          Narrative:He gets back in the TARDIS and i hear that whirring sound again.
+          Before i know it, TARDIS phases out and dissappears into thin air.''')
+          print('''Me: Hmmm... If only this story was about the Doctor Who fandom and not my coding progress...
+          Not complaining though!!''')
+        else:
+          print('''Me:How can you not know the year?
+          I'm sorry but i have to leave now.
+          .
+          .
+          .
+          Result:You passed an awsome oppurtunity and no adventures were had that day :(
+            TRY AGAIN? ''')
+          f=input("yes or no: ")
+          if f=='yes':
+            print('Reminder:He wants to know the year.')
+            d=int(input('enter the year: '))
+            print("Doctor:", d,'''Really?Right year wrong century.
+            Me:What?
+            Doctor:What's your name?''')
+            e=input("Enter your name: ")
+            print("Doctor:You see", e ,'''I am actually a time traveller. 
+          I'm a time lord from Gallifry.Last of my kind. This box is my time machine.
+          She's called the TARDIS.
+          Me:Really...?
+          Doctor:Yup.And i'm late for a wedding.Gotta go!!
+          Narrative:He gets back in the TARDIS and i hear that whirring sound again.
+          Before i know it, TARDIS phases out and dissappears into thin air.''')
+            print('''Me: Hmmm... If only this story was about the Doctor Who fandom and not my coding progress...
+          Not complaining though!!''')
+          else:
+            print('''NO problem.You don't like fun.I get it''')
+def investigate():
+    print("Okay.Here i go.")
+    print('''I'm outside now.
+    It seems the noise is coming from what looks like a strange police phone call box.
+    wait! How did a thing this big get here infront of my front door without me noticing??!!
+    Oh! There's movement!
+  
+    Should i stick around and hide or go back inside? ''')
+    b=input("Type hide or run: ")
+    if b=='hide':
+      print('''Good call.
+      Wait.It seems a person is coming out of the box!!.
+      He saw me.
+      .
+      .
+      .''')
+      caught()
+      
+    else:
+      print("No use running!!He saw me!!")
+      caught()
+
+
+print('''It's a day like any other.I'm sitting in my room and suddenly i hear a whirring sound outside...
+Almost like metal scraping.''')
+print('Should i go investigate?')
+a=input('Type yes or no: ')
+if a=='yes':
+  investigate()  
+    
+
+else:
+  print('''Really?I was kinda curious.
+  Let's go investigate because i want to go!''')
+  investigate()
